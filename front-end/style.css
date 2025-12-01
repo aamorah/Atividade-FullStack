@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: darkgoldenrod;
+    background: linear-gradient(180deg);
+    background-color: antiquewhite;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    /* Centraliza tudo no meio da página */
+}
+
+
+main {
+    width: min(94%, 420px);
+    background: #ffffffcc;
+    /* Leve transparência para integrar com o fundo azul */
+    backdrop-filter: blur(6px);
+    border: 1px solid;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px (43, 108, 176, 0.15);
+    padding: 24px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 18px;
+    padding: 50px;
+}
+
+img {
+    border-radius: 70px;
+}
+
+
+h1 {
+    font-size: 1.4rem;
+    margin: 0 0 6px;
+    color: chocolate;
+}
+
+
+h2 {
+    font-size: 1.4rem;
+    margin: 0 0 6px;
+    color: chocolate;
+}
+
+
+form {
+    display: grid;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+
+campo {
+    display: grid;
+    gap: 6px;
+}
+
+
+
+input[type="text"],
+input[type="email"],
+input[type="message"] {
+    width: 100%;
+    padding: 7px 0px;
+    border: 2px solid;
+    border-radius: 10px;
+    border-color: khaki;
+    outline: none;
+    background: #fff;
+    font-size: 1rem;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+
+input::placeholder {
+    color: gray;
+    font-size: small;
+    padding: 4px;
+}
+
+
+input:focus {
+    border-color: blueviolet;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, .15);
+}
+
+
+
+button {
+    margin-top: 6px;
+    width: 100%;
+    padding: 12px 16px;
+    border: 0;
+    border-color: #753d09;
+    border-radius: 10px;
+    background: linear-gradient(180deg,
+            #bba907);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 5px 18px rgba(255, 238, 2, 0.25);
+    transition: transform .05s ease, filter .15s ease, box-shadow .15s ease;
+}
+
+
+button:hover {
+    filter: brightness(1.03);
+    box-shadow: 0 8px 20px rgba(250, 183, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(1px);
+}
